@@ -40,7 +40,7 @@
   <a href="https://github.com/PiyushYadav15/StudentPlanner">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=PiyushYadav15&repo=StudentPlanner&theme=radical" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME/Shoe-Selling-Platform">
+  <a href="https://github.com/PiyushYadav15/React-Job-Card-UI">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=Shoe-Selling-Platform&theme=radical" />
   </a>
 </p>

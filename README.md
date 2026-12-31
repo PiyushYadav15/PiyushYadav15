@@ -51,6 +51,7 @@
 
 ### 📫 Connect with Me
 <p>piyushyadav2915@gmail.com</p>  
+<p>www.linkedin.com/in/piyush-yadav1529</p>  
 <p align="center">
   <a href="piyushyadav2915@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="www.linkedin.com/in/piyush-yadav1529"><img src="https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
